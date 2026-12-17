@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010325-C659-LenzQuadraticUnitDistanceLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c3284641557a2f903fba040675190e0a8810948aa62fa28f24a766cf5beabe7e",
+      "source": {
+        "revision": "86ad540c29f278adedc54144146dc3f386358a99",
+        "path": "README.md",
+        "sha256": "bd61a03f5209aaf9411888d5073a304c5ba19bce4076da54d09e30841313c1ea",
+        "authors": [
+          "Hanfried Lenz"
+        ],
+        "locator": "Section 1.1, the Lenz construction on balanced orthogonal circles",
+        "prior_credit": "Lenz’s construction was reported by Erdős. Swanepoel gives the balanced allocation on orthogonal circles, which bounds the discrepancy by a constant for fixed dimension."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $d\\ge4$, put $p=\\lfloor d/2\\rfloor$. There is a constant $C\\ge0$, depending on $d$, such that for every nonnegative integer $n$, $$ f_d(n)\\ge\\frac{p-1}{2p}n^2-C.$$",
+          "title": "Lenz’s quadratic lower bound for unit distances in dimension at least four",
+          "value": "The statement preserves a single additive constant for every size in each dimension."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge4$，令 $p=\\lfloor d/2\\rfloor$。存在可依赖于 $d$ 的常数 $C\\ge0$，使得对每个非负整数 $n$，都有 $$ f_d(n)\\ge\\frac{p-1}{2p}n^2-C$$。",
+          "title": "至少四维空间中单位距离数的 Lenz 二次下界",
+          "value": "对每个维数，目标用同一个加法常数控制所有点数。"
+        }
+      }
+    }
+  }
 }
